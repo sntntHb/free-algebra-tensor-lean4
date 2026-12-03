@@ -1,0 +1,21 @@
+{
+  "title": "Complete Resolution of Makar-Limanov Problem 14 on Tensor Factorizations of Free Associative Algebras (ARXM-30075)",
+  "description": "Complete resolution of Problem 14 (Leonid Makar-Limanov) from arXiv:0909.1462v1 ('Open problems of the conference Automorphisms of Affine Spaces', 2009): proves affirmatively that if A \\otimes_k B \\cong F_n over any field k and any rank n >= 0, then one factor is isomorphic to k = F_0 and the other to F_n (via an elementary characteristic-free retraction, commutator-dependence, and minimal-order ideal cancellation argument without external structure theorems), proves the affirmative Z-algebra analogue for Z<X>, and constructs explicit negative counterexamples for general unital rings under \\otimes_Z against F_n = k<X> in both characteristic p > 0 ((Z/p^2Z) \\otimes_Z F_p<X> \\cong F_p<X>) and characteristic 0 (Z_{(2)} \\otimes_Z Z[1/2]<X> \\cong Q<X>). Formalized in pure Lean 4 (v4.36.0) core (zero external imports, standard axioms only) and verified in pure Python.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb",
+      "affiliation": "Independent Researcher"
+    }
+  ],
+  "keywords": [
+    "free associative algebra",
+    "tensor product",
+    "Makar-Limanov problem",
+    "affine spaces",
+    "noncommutative ring theory",
+    "Lean 4"
+  ],
+  "notes": "Standalone Lean 4 (v4.36.0) core formalization (zero external imports) and pure-stdlib exact verifier for ARXM-30075 Problem 14."
+}

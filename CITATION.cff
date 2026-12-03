@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software or proof, please cite it as below."
+title: "Complete Resolution of Makar-Limanov Problem 14 on Tensor Factorizations of Free Associative Algebras (ARXM-30075)"
+type: software
+authors:
+  - alias: sntntHb
+    name-particle: ""
+    family-names: sntntHb
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+repository-code: "https://github.com/sntntHb/free-algebra-tensor-lean4"
+url: "https://github.com/sntntHb/free-algebra-tensor-lean4"
+keywords:
+  - free associative algebra
+  - tensor product
+  - Makar-Limanov problem
+  - noncommutative ring theory
+  - Lean 4
