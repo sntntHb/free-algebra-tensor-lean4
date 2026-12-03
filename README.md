@@ -1,5 +1,7 @@
 # Complete Resolution of Makar-Limanov Problem 14 on Tensor Factorizations of Free Associative Algebras (`ARXM-30075`)
 
+[![Verify Lean 4](https://github.com/sntntHb/free-algebra-tensor-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/free-algebra-tensor-lean4/actions/workflows/verify.yml)
+
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24771379.svg)](https://doi.org/10.5281/zenodo.24771379)
