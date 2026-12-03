@@ -2,6 +2,9 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0-blue.svg)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Concept DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24771379.svg)](https://doi.org/10.5281/zenodo.24771379)
+[![Version DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24771380.svg)](https://doi.org/10.5281/zenodo.24771380)
+[![unsolved-science PR #4131](https://img.shields.io/badge/unsolved--science-PR%20%234131-purple.svg)](https://github.com/Okidoki9903/unsolved-science/pull/4131)
 
 This repository resolves **Problem 14** (posed by Leonid Makar-Limanov) in *Open problems of the conference Automorphisms of Affine Spaces* ([arXiv:0909.1462v1](https://arxiv.org/abs/0909.1462v1), Radboud University Nijmegen, 2009):
 
